@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1037572722684",
+    "project_id": "english-plus-app",
+    "storage_bucket": "english-plus-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1037572722684:android:af76eff174a45d1f862c79",
+        "android_client_info": {
+          "package_name": "com.example.english_plus"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBNZu3-lPZ7T6UtlpO27nK1WvFViRI5iNI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
